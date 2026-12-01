@@ -3,7 +3,11 @@
 declare const zaraz:
   | {
       // The consent methods are undefined until Zaraz finishes loading.
-      consent?: { APIReady: boolean };
+      consent?: {
+        APIReady: boolean;
+        getAll: () => Record<string, boolean>;
+        sendQueuedEvents: () => void;
+      };
       showConsentModal?: () => void;
       track: (
         eventName: string,
