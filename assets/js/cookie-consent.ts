@@ -1,21 +1,23 @@
-// The consent choices when the Zaraz Consent API became ready or when the
-// visitor last changed them.
-let consentChoices: Record<string, boolean> = {};
+// The "Site search (Google)" purpose in the blog's Zaraz consent settings.
+const SITE_SEARCH_PURPOSE_ID = 'pGJb';
+
+// Whether this page asked Zaraz to load site search.
+let siteSearchRequested = false;
 
 // The consent modal and the site search widget both need Zaraz. Content
 // blockers can stop Zaraz from loading, so their buttons stay hidden until
 // the Zaraz Consent API is ready.
-document.addEventListener('zarazConsentAPIReady', onConsentAPIReady);
+document.addEventListener('zarazConsentAPIReady', showZarazButtons);
 
 // Zaraz loads newly allowed tools after the visitor confirms the consent
-// modal only if the page loaded without a consent cookie. This loads them in
-// the other case too, for example site search for a visitor who declined it
-// on an earlier visit.
-document.addEventListener('zarazConsentChoicesUpdated', loadNewlyAllowedTools);
+// modal only if the page loaded without a consent cookie. This loads site
+// search in the other case too, for example for a visitor who declined it on
+// an earlier visit.
+document.addEventListener('zarazConsentChoicesUpdated', loadSiteSearch);
 
 window.addEventListener('DOMContentLoaded', () => {
   if (typeof zaraz !== 'undefined' && zaraz.consent?.APIReady) {
-    onConsentAPIReady();
+    showZarazButtons();
   }
 
   // Reopens the Zaraz consent modal so visitors can change their cookie
@@ -26,24 +28,20 @@ window.addEventListener('DOMContentLoaded', () => {
 
   // Zaraz adds the Google site search widget only after the visitor allows
   // the "Site search (Google)" purpose. Until then, the search button opens
-  // the consent modal instead of doing nothing.
+  // the consent modal instead of doing nothing. Zaraz adds the widget a
+  // moment after the visitor allows site search, so a click in that time
+  // does nothing.
   document
     .querySelector('#searchWidgetTrigger')
     ?.addEventListener('click', () => {
-      if (!document.querySelector('gen-search-widget')) {
+      if (
+        !document.querySelector('gen-search-widget') &&
+        !isSiteSearchAllowed()
+      ) {
         showConsentModal();
       }
     });
 });
-
-function onConsentAPIReady() {
-  showZarazButtons();
-
-  const consent = getConsent();
-  if (consent) {
-    consentChoices = consent.getAll();
-  }
-}
 
 function showZarazButtons() {
   document
@@ -53,21 +51,36 @@ function showZarazButtons() {
     });
 }
 
-function loadNewlyAllowedTools() {
-  const consent = getConsent();
-  if (!consent) {
+function loadSiteSearch() {
+  if (
+    siteSearchRequested ||
+    document.querySelector('gen-search-widget') ||
+    !isSiteSearchAllowed()
+  ) {
     return;
   }
 
-  const choices = consent.getAll();
-  const hasNewlyAllowed = Object.keys(choices).some(
-    (purposeId) => choices[purposeId] && !consentChoices[purposeId]
-  );
-  consentChoices = choices;
+  // This sends the consented pageview, which runs every allowed tool. A tool
+  // that already runs on this page runs again.
+  siteSearchRequested = true;
+  zaraz?.consent?.sendQueuedEvents();
+}
 
-  if (hasNewlyAllowed) {
-    consent.sendQueuedEvents();
+function isSiteSearchAllowed() {
+  if (typeof zaraz === 'undefined' || !zaraz.consent) {
+    console.error('Zaraz consent is not available; cannot check site search');
+    return false;
   }
+
+  const allowed = zaraz.consent.get(SITE_SEARCH_PURPOSE_ID);
+  if (allowed === undefined) {
+    console.error(
+      `Zaraz has no consent purpose ${SITE_SEARCH_PURPOSE_ID} for site search`
+    );
+    return false;
+  }
+
+  return allowed;
 }
 
 function showConsentModal() {
@@ -77,13 +90,4 @@ function showConsentModal() {
   }
 
   zaraz.showConsentModal();
-}
-
-function getConsent() {
-  if (typeof zaraz === 'undefined' || !zaraz.consent) {
-    console.error('Zaraz consent is not available; cannot read choices');
-    return undefined;
-  }
-
-  return zaraz.consent;
 }
