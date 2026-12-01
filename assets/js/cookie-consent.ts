@@ -12,8 +12,9 @@ document.addEventListener('zarazConsentAPIReady', showZarazButtons);
 // Zaraz loads newly allowed tools after the visitor confirms the consent
 // modal only if the page loaded without a consent cookie. This loads site
 // search in the other case too, for example for a visitor who declined it on
-// an earlier visit.
-document.addEventListener('zarazConsentChoicesUpdated', loadSiteSearch);
+// an earlier visit. Zaraz also does not unload a tool when the visitor
+// withdraws consent, so the page reloads without site search.
+document.addEventListener('zarazConsentChoicesUpdated', updateSiteSearch);
 
 window.addEventListener('DOMContentLoaded', () => {
   if (typeof zaraz !== 'undefined' && zaraz.consent?.APIReady) {
@@ -51,12 +52,17 @@ function showZarazButtons() {
     });
 }
 
-function loadSiteSearch() {
-  if (
-    siteSearchRequested ||
-    document.querySelector('gen-search-widget') ||
-    !isSiteSearchAllowed()
-  ) {
+function updateSiteSearch() {
+  const siteSearchLoaded =
+    siteSearchRequested || document.querySelector('gen-search-widget') !== null;
+  const allowed = isSiteSearchAllowed();
+
+  if (siteSearchLoaded && !allowed) {
+    location.reload();
+    return;
+  }
+
+  if (siteSearchLoaded || !allowed) {
     return;
   }
 
