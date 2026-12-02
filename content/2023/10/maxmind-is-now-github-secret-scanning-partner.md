@@ -24,7 +24,7 @@ GeoLite services, or download the GeoIP and GeoLite databases—with your
 privileges.
 
 As GitHub recently announced,
-[MaxMind is now a GitHub secret scanning partner](https://github.blog/changelog/2023-10-05-maxmind-is-now-a-github-secret-scanning-partner/).
+[MaxMind is now a GitHub secret scanning partner](https://blog.github.com/changelog/2023-10-05-maxmind-is-now-a-github-secret-scanning-partner/).
 
 This partnership adds extra layers of security for MaxMind customers. GitHub
 will scan repositories for MaxMind license keys and forward them to our team. We
