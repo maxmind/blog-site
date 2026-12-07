@@ -32,7 +32,7 @@ businesses’ internal fraud detection strategies. According to a recent report,
 more than 90 percent of businesses support omnichannel commerce, but only about
 46 percent have sufficient fraud management solutions on all those channels. In
 fact, card-not-present fraud is
-[expected to outpace e-commerce growth](https://thepaypers.com:443/interviews/fraud-solutions-for-order-reviews-are-of-seminal-importance-for-ecommerce/771568-38),
+[expected to outpace e-commerce growth](https://thepaypers.com/payments/interviews/fraud-solutions-for-order-reviews-are-of-high-importance-for-ecommerce),
 leaving many businesses to quickly scale their anti-fraud capabilities in order
 to keep up.
 
@@ -80,7 +80,7 @@ In fact, China is considered to be both
 in the world and
 [one of the primary drivers of mobile wallet](https://web.archive.org/web/20260306175822/https://nielseniq.com/global/en/insights/report/2018/nielsen-over-90-percent-chinese-tourists-would-use-mobile-payment-overseas-given-the-option/)
 usage. But Chinese consumers also suffer from
-[increased rates of mobile payments fraud](https://thepaypers.com/digital-identity-security-online-fraud/mobile-payment-fraud-on-the-rise-in-china-unionpay-survey-reveals/771616-26).
+[increased rates of mobile payments fraud](https://thepaypers.com/fraud-and-fincrime/news/mobile-payment-fraud-on-the-rise-in-china-unionpay-survey-reveals).
 
 When mobile wallets first emerged in the US, people became concerned by China’s
 high fraud rates, leading to
