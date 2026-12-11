@@ -4,8 +4,8 @@
 # CI runs against built HTML with --root-dir:
 #   hugo && lychee './public/**/*.html' --root-dir "$(pwd)/public"
 
-# Include URL fragments in checks
-include_fragments = true
+# Include anchor fragments (#section) in checks
+include_fragments = "anchor-only"
 
 # Resolve directory URLs to index.html for fragment checking (Hugo pretty URLs)
 index_files = ["index.html"]
