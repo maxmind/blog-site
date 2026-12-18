@@ -1,5 +1,8 @@
 ---
 title: "What Are minFraud Alerts And What Do I Do With Them?"
+summary:
+  "Learn how minFraud alerts notify you of post-transaction risk changes and
+  discover how to receive and act on these signals to mitigate emerging fraud."
 date: "2021-05-12"
 category:
   - "Fraud and risk"

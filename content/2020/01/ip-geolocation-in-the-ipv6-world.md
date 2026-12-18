@@ -1,5 +1,8 @@
 ---
 title: "IP Geolocation in the IPv6 World"
+summary:
+  "Learn how IPv6 addresses are allocated and discover how MaxMind maintains
+  geolocation accuracy despite the massive address pool."
 date: "2020-01-22"
 headerImage: "/images/2020/01/ip-geolocation-in-the-ipv6-world.webp"
 category:

@@ -1,6 +1,10 @@
 ---
 title: "Enhance your fraud strategy with risk score reasons | MaxMind"
 heading: "How to enhance your fraud strategy with minFraud risk score reasons"
+summary:
+  "Most current fraud models are a black box. See how you can introduce
+  transparency and gain insight into fraud signals at a granular level with risk
+  score reasons."
 date: "2025-02-19"
 headerImage: "/images/2025/02/risk-score-reasons.webp"
 category:

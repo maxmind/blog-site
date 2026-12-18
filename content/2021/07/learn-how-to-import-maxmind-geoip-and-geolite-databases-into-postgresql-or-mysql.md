@@ -2,6 +2,10 @@
 title:
   "Learn how to import MaxMind GeoIP and GeoLite databases into PostgreSQL or
   MySQL"
+summary:
+  "Discover how to import CSV versions of MaxMind IP geolocation databases into
+  popular SQL database systems and explore tips for indexing data to ensure
+  faster searching."
 date: "2021-07-15"
 aliases:
   - /learn-how-to-import-maxmind-geoip2-and-geolite2-databases-into-postgresql-or-mysql/

@@ -1,5 +1,8 @@
 ---
 title: "Case Study: Using Historical Transaction Data to Reduce Chargebacks"
+summary:
+  "Learn how analyzing historical transaction data helps identify fraud patterns
+  and reduces overall chargeback volume."
 date: "2016-01-04"
 category:
   - "Fraud and risk"

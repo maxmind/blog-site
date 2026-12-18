@@ -1,5 +1,8 @@
 ---
 title: "How to map custom boundaries in Kibana with reverse geocoding"
+summary:
+  "Learn how to use reverse geocoding in the Elastic Stack to map IP data to
+  custom regions and create choropleth maps for deeper geographic insights."
 date: "2021-03-03"
 category:
   - "IP intelligence"

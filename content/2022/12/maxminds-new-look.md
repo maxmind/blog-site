@@ -1,5 +1,9 @@
 ---
 title: "MaxMind’s New Look"
+summary:
+  "MaxMind is debuting a refreshed logo that combines the best of our classic
+  geolocation intelligence and fraud detection brand with contemporary design
+  cues."
 date: "2022-12-15"
 headerImage: "/images/2022/12/maxminds-new-look.webp"
 category:

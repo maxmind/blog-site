@@ -1,5 +1,9 @@
 ---
 title: "minFraud services now support 8 digit IINs"
+summary:
+  "With the payment industry’s transition from 6-digit to 8-digit IINs, see how
+  we're helping to ensure continued accuracy in fraud detection and PCI
+  compliance."
 date: "2022-01-31"
 images:
   - /images/minfraud.svg

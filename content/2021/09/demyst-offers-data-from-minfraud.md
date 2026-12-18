@@ -1,7 +1,9 @@
 ---
-title:
-  "DemystData’s fraud solutions offer best-in-class IP risk data from the
-  minFraud service to help financial services firms prevent fraud"
+title: "DemystData’s solutions help financial services firms prevent fraud"
+summary:
+  "Learn how Demyst uses minFraud data within its unified API to help financial
+  services firms identify high-risk transactions, preventing ATOs and synthetic
+  fraud."
 date: "2021-09-07"
 images:
   - /images/2021/09/demyst.svg

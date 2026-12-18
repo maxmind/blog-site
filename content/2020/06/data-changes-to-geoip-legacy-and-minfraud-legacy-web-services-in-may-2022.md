@@ -1,6 +1,9 @@
 ---
 title:
   "Data Changes to GeoIP Legacy and minFraud Legacy Web Services in May 2022"
+summary:
+  "Learn about region code and field updates coming to legacy services as they
+  transition to the more modern GeoIP2 data set."
 date: "2020-06-15"
 category:
   - "News"

@@ -1,5 +1,8 @@
 ---
 title: "Rising E-Commerce Fraud Trends and How to Combat Them"
+summary:
+  "Explore emerging omnichannel fraud trends and learn how to use granular data
+  points and machine learning to refine your detection strategies."
 date: "2018-03-22"
 category:
   - "Fraud and risk"

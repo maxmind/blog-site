@@ -1,5 +1,9 @@
 ---
 title: "UMass's Rescue Lab uses GeoIP to help rescue children from abuse"
+summary:
+  "Discover how UMass researchers use GeoIP data to help law enforcement
+  delegate cases to proper jurisdictions and learn about the impact of these
+  forensic tools."
 date: "2021-04-05"
 aliases:
   - /umasss-rescue-lab-uses-geoip2-to-help-rescue-children-from-abuse/

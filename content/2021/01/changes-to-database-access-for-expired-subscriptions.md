@@ -1,5 +1,8 @@
 ---
 title: "Changes to Database Access for Expired Subscriptions"
+summary:
+  "Learn how MaxMind is restricting database downloads for expired subscriptions
+  to ensure production environments use accurate and privacy-compliant data."
 date: "2021-01-18"
 category:
   - "IP intelligence"

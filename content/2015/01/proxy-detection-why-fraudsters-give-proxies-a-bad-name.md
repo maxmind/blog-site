@@ -1,5 +1,8 @@
 ---
 title: "Proxy Detection - Why Fraudsters Give Proxies a Bad Name"
+summary:
+  "Learn why fraudsters use proxies to hide their location and how proxy
+  detection helps secure online businesses."
 date: "2015-01-23"
 category:
   - "Fraud and risk"

@@ -1,5 +1,8 @@
 ---
 title: "Introducing the GeoIP2 Beta"
+summary:
+  "Learn about the new features introduced in the beta release of GeoIP2, the
+  successor line of products and services to the GeoIP brand."
 date: "2013-07-01"
 category:
   - "IP intelligence"

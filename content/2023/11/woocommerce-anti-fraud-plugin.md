@@ -2,6 +2,10 @@
 title:
   "The WooCommerce Anti-Fraud plugin gets a power boost with MaxMind's fraud
   detection API integration"
+summary:
+  "Download the WooCommerce Anti-Fraud plugin to prevent phishing, credit card
+  fraud, and other types of malicious online transactions on your WooCommerce
+  store."
 date: "2023-11-06"
 headerImage: "/images/2023/11/opmc-maxmind-ecommerce-plugin-partnership.webp"
 category:

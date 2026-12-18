@@ -1,5 +1,8 @@
 ---
 title: "Apple Pay: What Does It Have in Store for Online Merchants?"
+summary:
+  "Explore the potential impact of Apple Pay on the e-commerce landscape and
+  fraud prevention strategies."
 date: "2014-12-02"
 category:
   - "Fraud and risk"

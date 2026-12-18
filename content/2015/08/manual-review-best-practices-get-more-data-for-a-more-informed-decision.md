@@ -1,6 +1,9 @@
 ---
 title:
   "Manual Review Best Practices: Get More Data for a More Informed Decision"
+summary:
+  "Explore best practices for enriching manual reviews with additional data to
+  make more accurate fraud decisions."
 date: "2015-08-31"
 category:
   - "Fraud and risk"

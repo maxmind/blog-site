@@ -1,5 +1,8 @@
 ---
 title: "Behind the Scenes: High Risk Shipping Addresses"
+summary:
+  "Learn how MaxMind identifies high-risk shipping addresses and freight
+  forwarders to help prevent fraud."
 date: "2016-04-04"
 category:
   - "Fraud and risk"

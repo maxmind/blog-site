@@ -1,5 +1,8 @@
 ---
 title: "MaxMind's Event Guide for This Year's MRC Vegas"
+summary:
+  "Discover MaxMind’s schedule for MRC Vegas, including sessions on account
+  takeover and opportunities to connect with product experts."
 date: "2018-02-28"
 category:
   - "Fraud and risk"

@@ -1,5 +1,8 @@
 ---
 title: "Enriching MMDB files with your own data using Go"
+summary:
+  "Discover how to build hybrid MMDB files using Go to enrich MaxMind databases
+  with your own internal departmental data."
 date: "2020-09-01"
 headerImage: "/images/2020/09/enriching-mmdb-files-with-your-own-data-using-go.webp"
 category:

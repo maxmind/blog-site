@@ -1,6 +1,9 @@
 ---
 title:
   "Integrating MaxMind's Free and Paid IP Geolocation Web Services (in PHP)"
+summary:
+  "Learn how to integrate free and paid MaxMind geolocation web services into
+  PHP and discover how to upgrade for higher accuracy and query limits."
 date: "2021-01-11"
 category:
   - "IP intelligence"
