@@ -2,6 +2,9 @@
 title:
   "Important Updates about TLS v1.0/v1.1, Unencrypted HTTP Requests, and the
   Legacy minFraud SOAP API"
+summary:
+  "Learn about the retirement of insecure TLS versions and unencrypted HTTP to
+  ensure better data security and protection for MaxMind users."
 date: "2019-04-12"
 category:
   - "News"

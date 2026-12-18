@@ -1,5 +1,8 @@
 ---
 title: "Case Study: Reducing Chargebacks Using the minFraud Service"
+summary:
+  "See how a merchant successfully lowered chargeback rates by integrating the
+  minFraud service into their workflow."
 date: "2016-05-04"
 category:
   - "Fraud and risk"

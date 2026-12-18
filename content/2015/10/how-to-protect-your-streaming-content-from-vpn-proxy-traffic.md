@@ -1,5 +1,8 @@
 ---
 title: "How to Protect Your Streaming Content from VPN & Proxy Traffic"
+summary:
+  "Learn how to use VPN and proxy detection to enforce geographic licensing
+  restrictions for streaming media."
 date: "2015-10-29"
 category:
   - "IP intelligence"

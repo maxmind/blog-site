@@ -1,5 +1,8 @@
 ---
 title: "Access MaxMind's data services via IPv6"
+summary:
+  "As internet users transition to IPv6, the MaxMind web services will now be
+  accessible via IPv6 to support modern networking standards."
 date: "2013-12-12"
 category:
   - "IP intelligence"

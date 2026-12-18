@@ -1,5 +1,8 @@
 ---
 title: "MaxMind Will Be Exhibiting at ad:tech November 1 and 2"
+summary:
+  "MaxMind announces its participation as an exhibitor at the ad:tech conference
+  for digital marketers."
 date: "2017-10-09"
 category:
   - "IP intelligence"

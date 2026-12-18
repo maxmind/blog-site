@@ -2,6 +2,9 @@
 title:
   "MaxMind and Dosh to speak about preventing referral program abuse at MRC
   Vegas 2019"
+summary:
+  "Discover strategies shared by MaxMind and Dosh at MRC Vegas 2019 for using
+  transactional data to prevent referral and incentive program abuse."
 date: "2019-03-06"
 category:
   - "Fraud and risk"

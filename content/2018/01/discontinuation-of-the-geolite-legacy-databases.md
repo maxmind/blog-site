@@ -1,5 +1,8 @@
 ---
 title: "Discontinuation of the GeoLite Legacy Databases"
+summary:
+  "See what went into MaxMind's decision regarding the end of support for legacy
+  GeoLite databases in favor of the GeoLite2 format."
 date: "2018-01-02"
 category:
   - "IP intelligence"

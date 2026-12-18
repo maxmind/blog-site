@@ -1,5 +1,9 @@
 ---
 title: "Using MaxMind’s accuracy radius"
+summary:
+  "An in-depth look at how to use MaxMind’s mappable IP geolocation area
+  alongside other tools to help you build applications that perform their
+  intended task."
 date: "2022-06-06"
 images:
   - /images/2022/06/accuracy-radius.png

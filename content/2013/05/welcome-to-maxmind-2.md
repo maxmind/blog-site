@@ -1,5 +1,8 @@
 ---
 title: "Welcome to MaxMind"
+summary:
+  "A short introduction to the MaxMind blog, which will feature insights on IP
+  intelligence and fraud prevention, product updates, case studies, and more."
 date: "2013-05-20"
 category:
   - "News"

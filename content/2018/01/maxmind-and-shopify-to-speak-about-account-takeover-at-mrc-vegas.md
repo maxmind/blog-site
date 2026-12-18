@@ -1,5 +1,8 @@
 ---
 title: "MaxMind and Shopify to Speak About Account Takeover at MRC Vegas"
+summary:
+  "MaxMind and Shopify present on account takeover prevention and detection
+  strategies at MRC Vegas."
 date: "2018-01-24"
 category:
   - "Fraud and risk"

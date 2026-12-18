@@ -1,5 +1,8 @@
 ---
 title: "GeoIP Legacy Databases have been Retired"
+summary:
+  "Learn why we retired our GeoIP Legacy databases, plus we share some other
+  important data changes to minFraud and GeoIP Legacy web services."
 date: "2022-06-01"
 images:
   - /images/2022/06/geoip-legacy-retirement.png

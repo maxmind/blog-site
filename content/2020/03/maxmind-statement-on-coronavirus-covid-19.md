@@ -1,5 +1,8 @@
 ---
 title: "MaxMind Statement on Coronavirus (COVID-19)"
+summary:
+  "Read about MaxMind’s commitment to service continuity and remote operations
+  during the COVID-19 pandemic to support its user community."
 date: "2020-03-20"
 category:
   - "News"

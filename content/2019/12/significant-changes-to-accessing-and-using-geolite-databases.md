@@ -1,5 +1,8 @@
 ---
 title: "Significant Changes to Accessing and Using GeoLite Databases"
+summary:
+  "Discover why registration is now required for GeoLite downloads and learn how
+  MaxMind is complying with global privacy regulations."
 date: "2019-12-18"
 aliases:
   - /significant-changes-to-accessing-and-using-geolite2-databases/

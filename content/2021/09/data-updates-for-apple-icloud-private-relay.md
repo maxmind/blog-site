@@ -1,5 +1,9 @@
 ---
 title: "Data Updates for Apple iCloud Private Relay"
+summary:
+  "See how we're incorporating Apple’s IP geolocation feeds and identifying
+  iCloud Private Relay IPs to provide accurate coarse geolocation and improved
+  risk assessment."
 date: "2021-09-09"
 images:
   - /images/2021/09/apple-relay.svg

@@ -1,5 +1,8 @@
 ---
 title: "Using MaxMind GeoIP Databases with HAProxy Enterprise"
+summary:
+  "Learn how to integrate MaxMind databases with HAProxy Enterprise to perform
+  high-speed geolocation lookups at the network edge."
 date: "2020-03-02"
 aliases:
   - /using-maxmind-geoip2-databases-with-haproxy-enterprise/

@@ -1,5 +1,8 @@
 ---
 title: "MaxMind Speaking at MRC. March 24, 2015 – Mark Your Calendar!"
+summary:
+  "Announcement of MaxMind's speaking engagement at the Merchant Risk Council
+  conference in March 2015."
 date: "2015-02-20"
 category:
   - "Fraud and risk"

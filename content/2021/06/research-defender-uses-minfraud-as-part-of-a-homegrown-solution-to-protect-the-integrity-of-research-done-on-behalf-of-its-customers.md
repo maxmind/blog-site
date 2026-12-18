@@ -2,6 +2,10 @@
 title:
   "Research Defender uses minFraud as part of a homegrown solution to protect
   the integrity of research done on behalf of its customers."
+summary:
+  "Learn how Research Defender integrates minFraud into its fraud detection
+  stack to identify suspicious survey respondents and ensure the quality of
+  market research data."
 date: "2021-06-28"
 category:
   - "Fraud and risk"

@@ -1,5 +1,8 @@
 ---
 title: "Retirement of GeoIP Legacy Downloadable Databases in May 2022"
+summary:
+  "Discover why MaxMind has retired legacy database formats and learn how to
+  migrate your systems to the current GeoIP2 standards."
 date: "2020-06-01"
 category:
   - "IP intelligence"

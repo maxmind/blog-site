@@ -1,5 +1,8 @@
 ---
 title: "GeoIP Services Ensure Fomo’s Customers Don’t “Miss Out” on Sales"
+summary:
+  "Discover how Fomo uses GeoIP data to display localized social proof
+  notifications that drive online sales."
 date: "2017-06-05"
 category:
   - "IP intelligence"

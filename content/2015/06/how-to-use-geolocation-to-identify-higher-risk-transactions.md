@@ -1,5 +1,8 @@
 ---
 title: "How to Use Geolocation to Identify Higher Risk Transactions"
+summary:
+  "Learn how to use distance checks between IP location and billing addresses to
+  spot high-risk orders."
 date: "2015-06-26"
 category:
   - "Fraud and risk"

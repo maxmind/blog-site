@@ -1,5 +1,8 @@
 ---
 title: "Introducing Consumer Privacy Networks"
+summary:
+  "We’re adding CPNs as a new type of network to our IP intelligence data to
+  help customers have a smarter approach to geofiltering and analytics."
 date: "2022-03-15"
 images:
   - /images/2022/03/consumer-privacy-networks.svg

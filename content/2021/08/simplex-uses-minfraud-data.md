@@ -2,6 +2,9 @@
 title:
   "Simplex uses minFraud data to train their algorithm to detect new
   cryptocurrency fraud patterns in real time"
+summary:
+  "See how Simplex uses minFraud data to train their algorithm to identify new
+  cryptocurrency fraud patterns in real time."
 date: "2021-08-12"
 category:
   - "Fraud and risk"
