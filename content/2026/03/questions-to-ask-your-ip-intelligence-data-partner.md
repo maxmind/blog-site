@@ -146,7 +146,7 @@ and create FCRA, ECOA, or state law violations depending on your use case.
 
 {{< highlight warning >}} MaxMind’s response: {{</ highlight >}} Data purchased
 directly from the MaxMind website is limited by the
-[terms set out in our End User License Agreement (EULA)](https://support.maxmind.com/knowledge-base/articles/internal-restricted-business-purposes),
+[terms set out in our End User License Agreement (EULA)](https://support.maxmind.com/knowledge-base/articles/sell-and-display-data-from-geoip-databases),
 which for example, prohibits the use of databases for ad-serving without
 explicit contractual permission. We also have in place restrictions that are
 designed to
