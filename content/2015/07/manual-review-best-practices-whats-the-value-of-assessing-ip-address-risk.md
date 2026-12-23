@@ -1,6 +1,9 @@
 ---
 title:
   "Manual Review Best Practices: What’s the Value of Assessing IP Address Risk?"
+summary:
+  "Understand the importance of IP address risk signals as a core component of
+  the manual fraud review process."
 date: "2015-07-29"
 category:
   - "Fraud and risk"

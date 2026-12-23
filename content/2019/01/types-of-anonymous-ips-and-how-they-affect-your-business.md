@@ -1,5 +1,8 @@
 ---
 title: "Types of Anonymous IPs and How They Affect Your Business"
+summary:
+  "Explore the different types of anonymous IP addresses and discover how they
+  impact e-commerce, digital advertising, and media streaming."
 date: "2019-01-24"
 category:
   - "IP intelligence"

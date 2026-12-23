@@ -1,6 +1,9 @@
 ---
 title:
   "Going Local: How MaxMind Helps GeoFli's Customers’ Conversion Rates Soar"
+summary:
+  "Learn how GeoFli uses GeoIP data to personalize website content and increase
+  customer conversion rates."
 date: "2018-01-02"
 category:
   - "IP intelligence"

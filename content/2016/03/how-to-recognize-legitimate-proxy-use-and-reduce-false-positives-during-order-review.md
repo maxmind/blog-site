@@ -2,6 +2,9 @@
 title:
   "How to recognize legitimate proxy use and reduce false positives during order
   review"
+summary:
+  "Discover how to distinguish between legitimate proxy users and malicious
+  activity to reduce friction for honest customers."
 date: "2016-03-04"
 category:
   - "IP intelligence"

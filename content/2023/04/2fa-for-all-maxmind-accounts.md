@@ -1,5 +1,8 @@
 ---
 title: "An added layer of security for all MaxMind accounts"
+summary:
+  "MaxMind now requires two-factor authentication (2FA) for all accounts and
+  users, with the default being email 2FA and an optional security key 2FA."
 date: "2023-04-26"
 headerImage: "/images/2023/04/2fa-for-all-maxmind-accounts.webp"
 category:

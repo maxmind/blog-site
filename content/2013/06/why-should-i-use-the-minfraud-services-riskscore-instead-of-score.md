@@ -1,5 +1,8 @@
 ---
 title: "Why Should I Use the minFraud Service's ‘riskScore’ Instead of ‘score’?"
+summary:
+  "Read this article to understand the advantages of using the more granular
+  minFraud riskScore for better precision compared to legacy scoring."
 date: "2013-06-04"
 category:
   - "Fraud and risk"

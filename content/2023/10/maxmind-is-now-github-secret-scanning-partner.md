@@ -1,5 +1,9 @@
 ---
-title: "MaxMind is now a Github secret scanning partner"
+title: "MaxMind is now a GitHub secret scanning partner"
+summary:
+  "Our partnership with GitHub adds extra layers of security for MaxMind
+  customers, helping our team to actively protect against fraudulent use of your
+  MaxMind account."
 date: "2023-10-30"
 headerImage: "/images/2023/10/maxmind-is-now-github-secret-scanning-partner.webp"
 category:

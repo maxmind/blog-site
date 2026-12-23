@@ -2,6 +2,10 @@
 title:
   "The impact of consumer privacy networks on geolocation, online security, and
   business tactics"
+summary:
+  "Learn about the unique challenges presented by consumer privacy networks
+  (CPNs), a new class of anonymizing networks that are increasingly popular with
+  users."
 date: "2024-07-03"
 headerImage: "/images/2024/07/cpn_blog_post.webp"
 category:

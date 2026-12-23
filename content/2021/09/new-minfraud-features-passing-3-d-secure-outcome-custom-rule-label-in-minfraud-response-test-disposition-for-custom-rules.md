@@ -1,7 +1,9 @@
 ---
-title:
-  "New minFraud features: passing 3-D Secure outcome, custom rule label in
-  minFraud response, “test” disposition for custom rules"
+title: "New features recently added to the minFraud service"
+summary:
+  "Learn about the latest minFraud updates, including improved scoring and new
+  tools for labeling and testing custom rules without affecting production
+  workflows."
 date: "2021-09-03"
 category:
   - "Fraud and risk"

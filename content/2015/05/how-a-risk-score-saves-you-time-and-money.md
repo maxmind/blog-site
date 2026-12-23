@@ -1,5 +1,8 @@
 ---
 title: "How a Risk Score Saves You Time and Money"
+summary:
+  "Discover how automated risk scoring improves operational efficiency by
+  reducing the need for costly manual reviews."
 date: "2015-05-27"
 category:
   - "Fraud and risk"

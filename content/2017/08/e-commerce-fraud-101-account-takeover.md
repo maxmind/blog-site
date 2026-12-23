@@ -1,5 +1,8 @@
 ---
 title: "E-commerce Fraud 101: Account Takeover"
+summary:
+  "An introduction to account takeover fraud and strategies for merchants to
+  detect and prevent unauthorized access."
 date: "2017-08-16"
 category:
   - "Fraud and risk"

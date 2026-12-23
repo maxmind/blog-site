@@ -1,5 +1,8 @@
 ---
 title: "The Easy Way to Use MaxMind GeoIP with Redshift"
+summary:
+  "Discover how to optimize GeoIP lookups in Amazon Redshift by using
+  specialized table structures for faster data processing."
 date: "2020-02-13"
 category:
   - "IP intelligence"

@@ -1,5 +1,8 @@
 ---
 title: '"AVS" and "CVV" Declines - Maximize Conversion AND Fraud Protection'
+summary:
+  "Learn how to optimize AVS and CVV check settings to balance fraud prevention
+  with high checkout conversion rates."
 date: "2014-02-14"
 category:
   - "Fraud and risk"

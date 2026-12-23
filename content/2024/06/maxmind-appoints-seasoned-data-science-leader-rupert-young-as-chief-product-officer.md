@@ -2,6 +2,10 @@
 title:
   "MaxMind appoints seasoned data science leader Rupert Young as Chief Product
   Officer"
+summary:
+  "A passion for stamps led to Rupert Young becoming a technology and
+  business-savvy leader with decades of experience in machine learning, fraud,
+  and security."
 date: "2024-06-11"
 headerImage: "/images/2024/06/cpo-announcement.webp"
 category:

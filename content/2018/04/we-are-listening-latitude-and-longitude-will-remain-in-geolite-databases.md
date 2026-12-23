@@ -1,6 +1,9 @@
 ---
 title:
   "We Are Listening: Latitude and Longitude Will Remain in the GeoLite Databases"
+summary:
+  "Discover why MaxMind decided to retain latitude and longitude coordinates in
+  GeoLite databases following feedback from the open-source community."
 date: "2018-04-11"
 aliases:
   - /we-are-listening-latitude-and-longitude-will-remain-in-geolite2-databases/

@@ -1,5 +1,8 @@
 ---
 title: "MaxMind's Paladin Report Is Now Available"
+summary:
+  "Access the Paladin Report for insights into fraud trends and risk assessment
+  data."
 date: "2017-10-09"
 category:
   - "News"

@@ -1,5 +1,9 @@
 ---
 title: "How accurate is IP geolocation?"
+summary:
+  "Learn about the factors that influence the accuracy of IP geolocation and how
+  MaxMind measures data quality to help you set realistic expectations for your
+  specific use case."
 date: "2021-07-01"
 lastmod: "2026-02-02"
 headerImage: "/images/2021/07/how-accurate-is-ip-geolocation.webp"

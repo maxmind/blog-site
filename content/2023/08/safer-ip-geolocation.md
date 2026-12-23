@@ -1,5 +1,8 @@
 ---
 title: "Safer IP geolocation with MaxMind"
+summary:
+  "Discover some of the tools and tactics that MaxMind has implemented to make
+  IP geolocation data safer, ensuring user privacy and regulatory compliance."
 date: "2023-08-09"
 headerImage: "/images/2023/08/safer-ip-geolocation.webp"
 category:

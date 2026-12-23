@@ -1,5 +1,8 @@
 ---
 title: "MaxMind Announces Corporate Giving Program"
+summary:
+  "MaxMind introduces its program for donating a portion of profits to
+  charitable organizations and social causes."
 date: "2015-03-26"
 category:
   - "News"
