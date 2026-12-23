@@ -107,8 +107,6 @@
     font-weight: 400;
     grid-area: copyright;
     grid-template-areas: 'p terms';
-    // Browsers ignore this value because of the quotes.
-    grid-template-columns: '3fr 1fr'; /* stylelint-disable-line declaration-property-value-no-unknown */
     text-align: left;
   }
 
